@@ -1,4 +1,4 @@
-import { useCallback } from 'react';
+import { useEffect, useCallback } from 'react';
 import ReactECharts from 'echarts-for-react';
 import { useAppDispatch, useAppSelector } from '../app/hooks';
 import { fetchLivePower, startPolling, stopPolling } from '../features/powerSlice';
@@ -32,8 +32,11 @@ export function LivePowerChart() {
         stopHookPolling();
     };
 
-    // On mount, if redux says polling (e.g. persisted?), start hook.
-    // For now, default is false.
+    // Auto-start polling on mount
+    useEffect(() => {
+        handleStart();
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, []);
 
     // Chart Option
     const option = {
@@ -44,11 +47,13 @@ export function LivePowerChart() {
         legend: {
             data: ['Active Power', 'Reactive Power'],
             textStyle: { color: '#ffffff' },
+            top: 0,
         },
         grid: {
             left: '3%',
             right: '4%',
             bottom: '3%',
+            top: 60,
             containLabel: true,
         },
         xAxis: {
