@@ -1,0 +1,180 @@
+.site-details-container {
+    min-height: 100vh;
+    background-color: #0d1117;
+    color: #c9d1d9;
+}
+
+.site-header {
+    height: 70px;
+    background: #161b22;
+    border-bottom: 1px solid #30363d;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.back-link {
+    color: #8b949e;
+    text-decoration: none;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: color 0.2s;
+}
+
+.back-link:hover {
+    color: white;
+}
+
+.site-title {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.site-title h1 {
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: #fff;
+}
+
+.mode-badge {
+    font-size: 0.75rem;
+    padding: 2px 8px;
+    border-radius: 12px;
+    border: 1px solid;
+    font-weight: 600;
+}
+
+.mode-badge.microgrid {
+    color: #2da44e;
+    border-color: #2da44e;
+    background: rgba(45, 164, 78, 0.1);
+}
+
+.mode-badge.grid-following {
+    color: #d29922;
+    border-color: #d29922;
+    background: rgba(210, 153, 34, 0.1);
+}
+
+.create-ticket-btn {
+    background: #40a9ff;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.create-ticket-btn:hover {
+    background: #1890ff;
+}
+
+.site-content {
+    padding: 32px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: #1e1e28;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.card .count {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.card .label {
+    font-size: 0.85rem;
+    color: #8b949e;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.card.down .count {
+    color: #cf222e;
+}
+
+.card.critical .count {
+    color: #cf222e;
+}
+
+.card.major .count {
+    color: #d29922;
+}
+
+.card.minor .count {
+    color: #dbab09;
+}
+
+.energy-section {
+    background: #1e1e28;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 24px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.section-header h2 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #f0f0f0;
+}
+
+.total-energy {
+    font-size: 0.95rem;
+    color: #8b949e;
+}
+
+.total-energy strong {
+    margin-left: 8px;
+    color: #fff;
+    font-size: 1.1rem;
+}
+
+.loading-screen,
+.error-screen {
+    display: flex;
+    height: 50vh;
+    align-items: center;
+    justify-content: center;
+    color: #8b949e;
+    font-size: 1.2rem;
+}
